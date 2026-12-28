@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/assets/banner.png" alt="DailySaku — patokan jatah harian dari sisa uang tercatatmu" width="100%"></p>
 
-<p align="center"><a href="https://github.com/DailySaku/DailySaku/actions/workflows/ci.yml"><img src="https://github.com/DailySaku/DailySaku/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/live-GitHub%20Pages-7c3aed" alt="GitHub Pages"></a> <a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/PWA-installable-4c1d95" alt="PWA: buka dan pasang DailySaku"></a> <a href="#lisensi"><img src="https://img.shields.io/badge/license-MIT-7c3aed" alt="License"></a></p>
+<p align="center"><a href="https://github.com/DailySaku/DailySaku/actions/workflows/ci.yml"><img src="https://github.com/DailySaku/DailySaku/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/live-GitHub%20Pages-6D28D9" alt="GitHub Pages"></a> <a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/PWA-installable-5B21B6" alt="PWA: buka dan pasang DailySaku"></a> <a href="#lisensi"><img src="https://img.shields.io/badge/license-MIT-6D28D9" alt="License"></a></p>
 
 # DailySaku
 
@@ -8,9 +8,9 @@ Aplikasi keuangan harian untuk mengatur uang saku: catat transaksi, anggaran per
 
 ## Unduh aplikasi Android
 
-[![Unduh APK DailySaku v1.0.1](https://img.shields.io/badge/Unduh%20APK-Android%20v1.0.1-7c3aed?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.1/DailySaku-v1.0.1.apk)
+[![Unduh APK DailySaku v1.0.2](https://img.shields.io/badge/Unduh%20APK-Android%20v1.0.2-6D28D9?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.2/DailySaku-v1.0.2.apk)
 
-**[⬇ Unduh APK langsung (rilis resmi v1.0.1)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.1/DailySaku-v1.0.1.apk)** · [Lihat halaman rilis](https://github.com/DailySaku/DailySaku-app/releases/tag/v1.0.1)
+**[⬇ Unduh APK langsung (rilis resmi v1.0.2)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.2/DailySaku-v1.0.2.apk)** · [Lihat halaman rilis](https://github.com/DailySaku/DailySaku-app/releases/tag/v1.0.2)
 
 > APK rilis resmi bertanda tangan (signed) dengan login Google native untuk backup Drive, dibagikan di luar Play Store. Android 8+, izinkan instal dari sumber ini bila diminta; unduh hanya dari rilis GitHub resmi DailySaku.
 
