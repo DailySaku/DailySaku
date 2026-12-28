@@ -1,12 +1,19 @@
 # DailySaku
 
-Aplikasi keuangan harian satu file. Data tersimpan di browser pengguna, backup otomatis ke Google Drive pengguna sendiri.
+Aplikasi keuangan harian untuk mengatur uang saku: catat pemasukan dan pengeluaran, atur anggaran per kategori, pantau sisa jatah aman harian, dan kejar target tabungan.
 
-## Deploy GitHub Pages
+**Coba langsung:** https://dailysaku.github.io/DailySaku/
 
-1. Buat repository baru di GitHub, misalnya `dailysaku` (public).
-2. Upload isi folder ini (`index.html`, ikon, `favicon.ico`) ke root repository, branch `main`.
-3. Buka Settings > Pages, Source: Deploy from a branch, Branch: `main` / `(root)`, Save.
-4. Tunggu 1-2 menit, aplikasi live di `https://<username>.github.io/dailysaku/`.
+## Fitur
 
-Catatan: data lama di Netlify tidak otomatis pindah karena beda domain. Ekspor backup JSON dari aplikasi lama, lalu impor di DailySaku, atau login Google Drive yang sama untuk memulihkan backup.
+- Catat transaksi pemasukan dan pengeluaran dengan kategori yang bisa disesuaikan
+- Anggaran bulanan per kategori, termasuk pengeluaran tetap harian, mingguan, dan bulanan
+- Jatah aman harian yang menyesuaikan sisa uang dan sisa hari
+- Target tabungan, hutang dan piutang, serta transaksi berulang
+- Laporan bulanan dan diagram pengeluaran
+- Mode gelap dan terang, tampilan nyaman di HP maupun desktop
+- Bisa dipasang sebagai aplikasi di layar utama (PWA) dan dipakai offline
+
+## Privasi
+
+DailySaku berjalan sepenuhnya di browser. Data keuangan tersimpan lokal di perangkat pengguna dan tidak dikirim ke server mana pun. Backup otomatis bersifat opsional ke Google Drive pengguna sendiri, dan ekspor-impor JSON tersedia untuk memindahkan data antarperangkat.
