@@ -1,6 +1,6 @@
-<p align="center"><img src=".github/assets/banner.png" alt="DailySaku" width="100%"></p>
+<p align="center"><img src=".github/assets/banner.png" alt="DailySaku — patokan jatah harian dari sisa uang tercatatmu" width="100%"></p>
 
-<p align="center"><a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/live-GitHub%20Pages-7c3aed" alt="GitHub Pages"></a> <a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/PWA-installable-4c1d95" alt="PWA: buka dan pasang DailySaku"></a> <a href="#lisensi"><img src="https://img.shields.io/badge/license-MIT-7c3aed" alt="License"></a></p>
+<p align="center"><a href="https://github.com/DailySaku/DailySaku/actions/workflows/ci.yml"><img src="https://github.com/DailySaku/DailySaku/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/live-GitHub%20Pages-7c3aed" alt="GitHub Pages"></a> <a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/PWA-installable-4c1d95" alt="PWA: buka dan pasang DailySaku"></a> <a href="#lisensi"><img src="https://img.shields.io/badge/license-MIT-7c3aed" alt="License"></a></p>
 
 # DailySaku
 
@@ -12,9 +12,11 @@ Aplikasi keuangan harian untuk mengatur uang saku: catat transaksi, anggaran per
 
 **[⬇ Unduh APK langsung (build uji v1.0.0-uji)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.0-uji/DailySaku-debug.apk)** · [Lihat halaman rilis](https://github.com/DailySaku/DailySaku-app/releases/tag/v1.0.0-uji)
 
-> APK ini build uji (debug), belum rilis produksi. Android 8+, izinkan instal dari sumber ini bila diminta.
+> APK ini build uji (debug) di luar Play Store, belum rilis produksi. Android 8+, izinkan instal dari sumber ini bila diminta; unduh hanya dari rilis GitHub resmi DailySaku dan anggap belum stabil. Login Google native belum ada di APK, jadi backup JSON berkala. Versi web/PWA tetap cara pakai utama.
 
-<p align="center"><img src=".github/assets/mockup.png" alt="Mockup DailySaku" width="260"></p>
+<p align="center"><img src=".github/assets/mockup.png" alt="Mockup contoh ilustrasi DailySaku, angka contoh bukan data nyata" width="260"></p>
+
+<p align="center"><em>Mockup contoh ilustrasi — angka bukan data nyata. Jatah aman adalah perkiraan patokan dari sisa uang tercatat, bukan jaminan uang cukup sampai akhir bulan; setoran tabungan tercatat sebagai pengeluaran.</em></p>
 
 
 ## Fitur
@@ -58,6 +60,10 @@ Satu file aplikasi (`index.html`, vanilla JS, tanpa framework) + `manifest.webma
 - [ ] Backup JSON terenkripsi opsional (kata sandi)
 - [ ] Kunci PIN di web + enkripsi lokal (PBKDF2)
 - [ ] Uji aksesibilitas pembaca layar menyeluruh
+
+## Sinkronisasi ke Android
+
+Repo ini sumber kebenaran aplikasi. Salinannya di `www/` repo [DailySaku-app](https://github.com/DailySaku/DailySaku-app) hanya boleh berbeda satu baris (`<script src="native.js"></script>`); sinkronkan dengan `scripts/sync-www.sh` di repo itu — CI di sana menggagalkan build bila drift.
 
 ## Kontribusi
 
