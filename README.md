@@ -16,4 +16,4 @@ Aplikasi keuangan harian untuk mengatur uang saku: catat pemasukan dan pengeluar
 
 ## Privasi
 
-Data keuanganmu tersimpan lokal di perangkatmu dan tidak dikirim ke server kami — DailySaku tidak punya server penyimpan data. Yang dimuat dari internet hanya font (Google Fonts) dan, bila kamu memilih backup, script login Google untuk menyambungkan Google Drive-mu sendiri. Backup otomatis bersifat opsional ke Google Drive pengguna sendiri, dan ekspor-impor JSON tersedia untuk memindahkan data antarperangkat.
+Data keuanganmu tersimpan lokal di perangkatmu dan tidak dikirim ke server kami — DailySaku tidak punya server penyimpan data. Font tertanam lokal; yang dimuat dari internet hanya, bila kamu memilih backup, script login Google untuk menyambungkan Google Drive-mu sendiri. Backup otomatis bersifat opsional ke Google Drive pengguna sendiri, dan ekspor-impor JSON tersedia untuk memindahkan data antarperangkat.

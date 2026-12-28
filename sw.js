@@ -1,5 +1,5 @@
 // DailySaku service worker — cache aplikasi agar bisa dipasang & dipakai offline.
-var CACHE = "dailysaku-v1";
+var CACHE = "dailysaku-v2-20261228";
 var ASSETS = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-180.png", "favicon.png", "favicon.ico"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
@@ -21,11 +21,13 @@ self.addEventListener("fetch", function (e) {
     }).catch(function () { return caches.match("index.html"); }));
     return;
   }
+  // Aset: stale-while-revalidate agar tidak basi setelah rilis.
   e.respondWith(caches.match(req).then(function (hit) {
-    return hit || fetch(req).then(function (res) {
+    var segar = fetch(req).then(function (res) {
       var copy = res.clone();
       caches.open(CACHE).then(function (c) { c.put(req, copy); });
       return res;
-    });
+    }).catch(function () { return hit; });
+    return hit || segar;
   }));
 });
