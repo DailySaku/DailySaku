@@ -1,19 +1,64 @@
+<p align="center"><img src=".github/assets/banner.png" alt="DailySaku" width="100%"></p>
+
+<p align="center">[![GitHub Pages](https://img.shields.io/badge/live-GitHub%20Pages-7c3aed)](https://dailysaku.github.io/DailySaku/) [![PWA](https://img.shields.io/badge/PWA-installable-4c1d95)](#) [![License](https://img.shields.io/badge/license-TBD-lightgrey)](#lisensi)</p>
+
 # DailySaku
 
-Aplikasi keuangan harian untuk mengatur uang saku: catat pemasukan dan pengeluaran, atur anggaran per kategori, pantau sisa jatah aman harian, dan kejar target tabungan.
+Aplikasi keuangan harian untuk mengatur uang saku: catat transaksi, anggaran per kategori, jatah aman harian, dan target tabungan. **Coba langsung:** https://dailysaku.github.io/DailySaku/
 
-**Coba langsung:** https://dailysaku.github.io/DailySaku/
+<p align="center"><img src=".github/assets/mockup.png" alt="Mockup DailySaku" width="260"></p>
+
 
 ## Fitur
 
-- Catat transaksi pemasukan dan pengeluaran dengan kategori yang bisa disesuaikan
-- Anggaran bulanan per kategori, termasuk pengeluaran tetap harian, mingguan, dan bulanan
-- Jatah aman harian yang menyesuaikan sisa uang dan sisa hari
-- Target tabungan, hutang dan piutang, serta transaksi berulang
-- Laporan bulanan dan diagram pengeluaran
-- Mode gelap dan terang, tampilan nyaman di HP maupun desktop
-- Bisa dipasang sebagai aplikasi di layar utama (PWA) dan dipakai offline
+- Catat pemasukan & pengeluaran, kategori bisa disesuaikan
+- Anggaran bulanan + pengeluaran tetap harian/mingguan/bulanan
+- **Jatah aman harian** yang menyesuaikan sisa uang dan sisa hari
+- Target tabungan, hutang-piutang, transaksi berulang
+- Laporan bulanan, diagram, mode gelap/terang
+- PWA: bisa dipasang di layar utama, dipakai offline
+- Data lokal di perangkat, backup Google Drive opsional (`drive.appdata`)
 
-## Privasi
+## Instalasi / menjalankan lokal
 
-Data keuanganmu tersimpan lokal di perangkatmu dan tidak dikirim ke server kami — DailySaku tidak punya server penyimpan data. Font tertanam lokal; yang dimuat dari internet hanya, bila kamu memilih backup, script login Google untuk menyambungkan Google Drive-mu sendiri. Backup otomatis bersifat opsional ke Google Drive pengguna sendiri, dan ekspor-impor JSON tersedia untuk memindahkan data antarperangkat.
+Tidak ada build step. Clone lalu buka `index.html`, atau sajikan folder ini:
+
+```bash
+git clone https://github.com/DailySaku/DailySaku.git
+cd DailySaku
+python3 -m http.server 8000
+# buka http://localhost:8000
+```
+
+## Arsitektur
+
+Satu file aplikasi (`index.html`, vanilla JS, tanpa framework) + `manifest.webmanifest` + `sw.js` (service worker, network-first untuk halaman). Data di `localStorage`; tidak ada server penyimpan data keuangan. Login Google hanya untuk backup Drive opsional.
+
+```text
+.
+├── index.html            # aplikasi (UI + logika)
+├── manifest.webmanifest  # PWA
+├── sw.js                 # service worker
+├── icon-*.png, favicon.* # ikon
+└── .github/              # aset, template, workflow CI
+```
+
+## Roadmap
+
+- [x] Aplikasi web + PWA offline
+- [x] Backup Google Drive opsional
+- [x] Landing page + halaman legal
+- [x] APK Android uji pertama
+- [ ] Login Google native di Android
+- [ ] Kunci PIN PBKDF2 + enkripsi lokal
+- [ ] Rilis Play Store
+
+## Kontribusi
+
+Baca [CONTRIBUTING.md](CONTRIBUTING.md). Laporkan bug lewat Issues, jangan sertakan data keuangan pribadi.
+
+## Lisensi
+
+Lisensi belum dipilih pemilik (placeholder). Seluruh hak dilindungi sampai lisensi resmi ditambahkan.
+
+<p align="center">© 2026 DailySaku Team</p>
